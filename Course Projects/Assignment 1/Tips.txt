@@ -1,0 +1,9 @@
+To run the code, do the followings:
+	Open Anaconda Prompt on Desktop
+	Type "conda activate cv_proj1"
+	Type "E:"
+	Type "cd E:\Ariya\SFU\Courses\CV\Assignments\Assignment 1\project1_package\project1\python"
+	Run the code "python train_lenet.py"
+
+To clean the Anaconda Prompt terminal, do the followings:
+	Type "cls"
